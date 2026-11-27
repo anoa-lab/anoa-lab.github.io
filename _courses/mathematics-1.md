@@ -41,8 +41,8 @@ Please note that all the lecture notes are in Indonesian.
 | 6 | Differentiation Rules: Derivative of trigonometric functions, Chain rule, Implicit differentiation, Inverse and Logarithmic function | [Lecture Notes]({{ site.baseurl }}/assets/courses/mathematics-1/lecture-06.pdf) |
 | 7 | Differentiation Rules: Exponential growth and decay, Related rates, Linear and differential approximation, Hyperbolic functions | [Lecture Notes]({{ site.baseurl }}/assets/courses/mathematics-1/lecture-07.pdf) |
 | 8 | Midterm Exam | -- |
-| 9 | Applications of Differentiation: Maximum and minimum values, Mean value theorem, Indeterminate form and l'Hospital rule | -- |
-| 10 | Applications of Differentiation: Optimization problems, Newton's method, Antiderivatives | -- |
+| 9 | Applications of Differentiation: Maximum and minimum values, Mean value theorem, Indeterminate form and l'Hospital rule | [Lecture Notes]({{ site.baseurl }}/assets/courses/mathematics-1/lecture-08.pdf) |
+| 10 | Applications of Differentiation: Optimization problems, Newton's method, Antiderivatives | [Lecture Notes]({{ site.baseurl }}/assets/courses/mathematics-1/lecture-09.pdf) |
 | 11 | Integral: Rieman sum and definite integral, Area and distance problems | -- |
 | 12 | Integral: Fundamental theorem of calculus, Net change theorem | -- |
 | 13 | Integral: Indefinite integral, Substitution rule | -- |
