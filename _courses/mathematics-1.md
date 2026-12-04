@@ -43,7 +43,7 @@ Please note that all the lecture notes are in Indonesian.
 | 8 | Midterm Exam | -- |
 | 9 | Applications of Differentiation: Maximum and minimum values, Mean value theorem, Indeterminate form and l'Hospital rule | [Lecture Notes]({{ site.baseurl }}/assets/courses/mathematics-1/lecture-08.pdf) |
 | 10 | Applications of Differentiation: Optimization problems, Newton's method, Antiderivatives | [Lecture Notes]({{ site.baseurl }}/assets/courses/mathematics-1/lecture-09.pdf) |
-| 11 | Integral: Rieman sum and definite integral, Area and distance problems | -- |
+| 11 | Integral: Rieman sum and definite integral, Area and distance problems | [Lecture Notes]({{ site.baseurl }}/assets/courses/mathematics-1/lecture-10.pdf) |
 | 12 | Integral: Fundamental theorem of calculus, Net change theorem | -- |
 | 13 | Integral: Indefinite integral, Substitution rule | -- |
 | 14 | Application of Integral: Areas between curves, Volume integral, Shells method | -- |
